@@ -1,0 +1,14 @@
+> 说明：格式要求在最后
+
+# 2017年11月
+
+# 2017年10月
+
+## 可选形式
+1. Wiki（不支持公式）。例如：https://github.com/iontrapnet/-/wiki/2D-AOD
+2. GitHub Pages的post功能，例如：https://github.com/iontrapnet/iontrapnet.github.io/blob/master/_posts/2017-10-14-AOD-Investigation.md ，编辑后会出现在： http://www.iontrap.net/notes/2017/10/14/AOD-Investigation/
+3. "作业部落" 。比如“魔法电路”的note：https://www.zybuluo.com/Gaiussheh/note/910265
+4. 图片（或者pdf/word/ppt）上传到：https://github.com/iontrapnet/-/ ，然后可以通过：http://www.iontrap.net/-/ 外链
+5. 印象笔记/为知笔记的链接。
+
+无论何种格式，最终都化为一个链接。在时间线后接着上一个人以Markdown的格式写下标题为 [姓名-关键词]() 的链接。
