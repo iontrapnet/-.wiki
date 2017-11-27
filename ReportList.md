@@ -3,7 +3,7 @@
 # 2017年11月
 [CML干了啥]()
 # 2017年10月
-[CML干了啥](https://www.iontrap.net/Maverickcml/blob/master/2017/Oct.)
+[CML干了啥](https://github.com/iontrapnet/Maverickcml/blob/master/2017/Oct.)
 ## 可选形式
 > 方便起见，都以iontrapnet/-这个仓库为例，可同理换成iontrapnet/自己的仓库
 
