@@ -7,7 +7,7 @@
 1. GitHub原本只是在线代码仓库，基本功能包括版本记录、合作编辑、Bug/需求讨论等
 2. 但对我们而言，他最大的用途在于稳定运维的服务器与外链访问，所以主要使用[wiki](https://help.github.com/articles/about-github-wikis/)与[pages](https://pages.github.com/)功能
 3. wiki用法比较简单，主要需要了解[Markdown格式](https://guides.github.com/features/mastering-markdown/)
-4. 注意GitHub Markdown不支持很多扩展功能，这时候可能需要“[作业部落]((https://www.zybuluo.com/mdeditor))”
+4. 注意GitHub Markdown不支持很多扩展功能，这时候可能需要“[作业部落](https://www.zybuluo.com/mdeditor)”
 5. pages标准用法是通过jekyll从markdown文件生成静态网页，但我们一般只需要拿它当[网盘](https://github.com/iontrapnet/-)用
 
 ## 功能划分
