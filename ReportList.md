@@ -5,6 +5,8 @@
 # 2017年10月
 
 ## 可选形式
+> 方便起见，都以iontrapnet/-这个仓库为例，可同理换成iontrapnet/自己的仓库
+
 1. Wiki（不支持公式）。例如：https://github.com/iontrapnet/-/wiki/2D-AOD
 2. GitHub Pages的post功能，例如：https://github.com/iontrapnet/iontrapnet.github.io/blob/master/_posts/2017-10-14-AOD-Investigation.md ，编辑后会出现在： http://www.iontrap.net/notes/2017/10/14/AOD-Investigation/
 3. "作业部落" 。比如“魔法电路”的note：https://www.zybuluo.com/Gaiussheh/note/910265
