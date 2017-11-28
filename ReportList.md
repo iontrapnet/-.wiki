@@ -1,11 +1,11 @@
 > 说明：格式要求在最后
 
 # 2017年11月
-[CML干了啥]()
+[CML干了啥](https://github.com/iontrapnet/Maverickcml/wiki/2017.11)
 
 [JY的十一月](https://github.com/iontrapnet/Yue_J/wiki/Report201711)
 # 2017年10月
-[CML干了啥](https://github.com/iontrapnet/Maverickcml/blob/master/2017/Oct.)
+[CML干了啥](https://github.com/iontrapnet/Maverickcml/wiki/2017.10)
 
 [JY的十月](https://github.com/iontrapnet/Yue_J/wiki/Report201710)
 ## 可选形式
