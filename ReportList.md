@@ -1,6 +1,8 @@
 > 说明：格式要求在最后
 
 # 2017年11月
+[MQX的十一月](https://github.com/iontrapnet/Ricardo-May/wiki/Report-List-2017)
+
 [SYF的十一月](https://www.zybuluo.com/Gaiussheh/note/970193)
 
 [CML干了啥](https://github.com/iontrapnet/Maverickcml/wiki/2017.11)
@@ -9,6 +11,8 @@
 
 [WJ十一月工作](http://www.iontrap.net/Jun_Wang/Nov2017/)
 # 2017年10月
+[MQX的十一月](https://github.com/iontrapnet/Ricardo-May/wiki/Report-List-2017)
+
 [CML干了啥](https://github.com/iontrapnet/Maverickcml/wiki/2017.10)
 
 [JY的十月](https://github.com/iontrapnet/Yue_J/wiki/Report201710)
