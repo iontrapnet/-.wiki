@@ -4,10 +4,14 @@
 [CML干了啥](https://github.com/iontrapnet/Maverickcml/wiki/2017.11)
 
 [JY的十一月](https://github.com/iontrapnet/Yue_J/wiki/Report201711)
+
+[WJ十一月工作](http://www.iontrap.net/Jun_Wang/Nov2017/)
 # 2017年10月
 [CML干了啥](https://github.com/iontrapnet/Maverickcml/wiki/2017.10)
 
 [JY的十月](https://github.com/iontrapnet/Yue_J/wiki/Report201710)
+
+[WJ十月工作](http://www.iontrap.net/Jun_Wang/Oct2017/)
 ## 可选形式
 > 方便起见，都以iontrapnet/-这个仓库为例，可同理换成iontrapnet/自己的仓库
 
