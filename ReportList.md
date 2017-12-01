@@ -1,7 +1,7 @@
 > 说明：格式要求在最后
 
 # 2017年11月
-[wy的十一月](https://github.com/WYu-pkuphy/iontrapnet.github.io/wiki/wy%E7%9A%84%E5%8D%81%E4%B8%80%E6%9C%88)
+[wy的十一月](https://github.com/WYu-pkuphy/iontrapnet.github.io/wiki/report-17-11)
 
 [WW的十一月](https://github.com/iontrapnet/Wen-Wang/wiki/Report-for-November,-2017)
 
