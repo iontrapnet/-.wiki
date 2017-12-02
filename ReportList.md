@@ -14,6 +14,8 @@
 [JY的十一月](https://github.com/iontrapnet/Yue_J/wiki/Report201711)
 
 [WJ十一月工作](http://www.iontrap.net/Jun_Wang/Nov2017/)
+
+[zwd十一月](https://github.com/iontrapnet/zhaowending/wiki/%E8%B5%B5%E6%96%87%E5%AE%9A%E5%8D%81%E4%B8%80%E6%9C%88%E6%8A%A5%E5%91%8A)
 # 2017年10月
 [MQX的十一月](https://github.com/iontrapnet/Ricardo-May/wiki/Report-List-2017)
 
@@ -22,6 +24,8 @@
 [JY的十月](https://github.com/iontrapnet/Yue_J/wiki/Report201710)
 
 [WJ十月工作](http://www.iontrap.net/Jun_Wang/Oct2017/)
+
+[zhaowending 十月](https://github.com/iontrapnet/zhaowending/wiki/zhaowending-October)
 ## 可选形式
 > 方便起见，都以iontrapnet/-这个仓库为例，可同理换成iontrapnet/自己的仓库
 
