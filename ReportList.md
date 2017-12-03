@@ -1,21 +1,22 @@
 > 说明：格式要求在最后
 
 # 2017年11月
-[wy的十一月](https://github.com/WYu-pkuphy/iontrapnet.github.io/wiki/report-17-11)
+[王玉](https://github.com/WYu-pkuphy/iontrapnet.github.io/wiki/report-17-11)
 
-[WW的十一月](https://github.com/iontrapnet/Wen-Wang/wiki/Report-for-November,-2017)
+[王雯](https://github.com/iontrapnet/Wen-Wang/wiki/Report-for-November,-2017)
 
-[MQX的十一月](https://github.com/iontrapnet/Ricardo-May/wiki/Report-List-2017)
+[梅全鑫](https://github.com/iontrapnet/Ricardo-May/wiki/Report-List-2017)
 
-[SYF的十一月](https://www.zybuluo.com/Gaiussheh/note/970193)
+[石元峰](https://www.zybuluo.com/Gaiussheh/note/970193)
 
-[CML干了啥](https://github.com/iontrapnet/Maverickcml/wiki/2017.11)
+[蔡明磊](https://github.com/iontrapnet/Maverickcml/wiki/2017.11)
 
-[JY的十一月](https://github.com/iontrapnet/Yue_J/wiki/Report201711)
+[姜越](https://github.com/iontrapnet/Yue_J/wiki/Report201711)
 
-[WJ十一月工作](http://www.iontrap.net/Jun_Wang/Nov2017/)
+[王峻](http://www.iontrap.net/Jun_Wang/Nov2017/)
 
-[zwd十一月](https://github.com/iontrapnet/zhaowending/wiki/%E8%B5%B5%E6%96%87%E5%AE%9A%E5%8D%81%E4%B8%80%E6%9C%88%E6%8A%A5%E5%91%8A)
+[赵文定](https://github.com/iontrapnet/zhaowending/wiki/%E8%B5%B5%E6%96%87%E5%AE%9A%E5%8D%81%E4%B8%80%E6%9C%88%E6%8A%A5%E5%91%8A)
+
 # 2017年10月
 [MQX的十一月](https://github.com/iontrapnet/Ricardo-May/wiki/Report-List-2017)
 
