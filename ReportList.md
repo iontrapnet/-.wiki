@@ -1,6 +1,6 @@
 > 说明：格式要求在最后
 # 2017年12月
-[姜越]（https://github.com/iontrapnet/Yue_J/wiki/Report201712）
+[姜越](https://github.com/iontrapnet/Yue_J/wiki/Report201712)
 
 [梅全鑫](https://github.com/iontrapnet/Ricardo-May/wiki/Report-List-2017)
 
