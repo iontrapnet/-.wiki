@@ -3,6 +3,8 @@
 [梅全鑫](https://github.com/iontrapnet/Ricardo-May/wiki/Report-List-2017)
 
 [王峻的十二月](http://www.iontrap.net/Jun_Wang/Dec2017)
+
+[石元峰](https://www.zybuluo.com/Gaiussheh/note/981811)
 # 2017年11月
 [王玉](https://github.com/WYu-pkuphy/iontrapnet.github.io/wiki/report-17-11)
 
