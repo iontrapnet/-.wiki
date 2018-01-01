@@ -1,7 +1,8 @@
 ## 常用
 * [买买买](./OrderList)
-* [TODO](./TaskList)
 * [报告老板](./ReportList)
+* [实验计划(Evernote)](https://www.evernote.com)
+* [实验记录(Onenote)](https://www.onenote.com)
 
 ## 使用说明
 1. GitHub原本只是在线代码仓库，基本功能包括版本记录、合作编辑、Bug/需求讨论等
