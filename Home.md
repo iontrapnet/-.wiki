@@ -1,6 +1,7 @@
 ## 常用
-* [买买买](./OrderList)
 * [报告老板](./ReportList)
+* [买买买](./OrderList)
+* [采购资料(百度企业云)](https://eyun.baidu.com)
 * [实验计划(Evernote)](https://www.evernote.com)
 * [实验记录(Onenote)](https://www.onenote.com)
 
