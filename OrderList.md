@@ -73,7 +73,9 @@ List for Vacuum Chamber
 |Copper Gaskets|10|GA-275|190.00|
 |Copper Gaskets|10|GA-450|260.00|
 |Copper Gaskets|5|GA-600|385.00|
-|Hex Head Bolt Kits|20|SBK832050,HBK25028088,HBK31224125|110.00, 135.00, 265.00|
+|Hex Head Bolt and nut|8|HBS25028138|290|
+|Hex Head Bolt and nut|10|HBS31224225|370|
+
 |Vented Ag-plated Socket Head Bolts|25|HCHU2528-150S4PV,HCHU3124-125S4PV, HCHU0832-050S4PV|90.00,65.00, 30.00|
 |inline connector|10|FTAIBC058|395.00|
 |Bellows|2|MH-CF-C48|2165.00|
