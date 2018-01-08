@@ -212,7 +212,7 @@ List for surface trap
 |刚下单|Ag coated bolt|25|20|-| SCREW,SOCKET HEAD CAP,SS, 8-32 X 1/2",AG PLATED|XTEMP-HD HHBU3124-200S4P0|Kurt|美国 | 文定 |
 |刚下单|Ag coated bolt|192|130|-| BOLT,HEX,SS,1/4-28 X 7/8", AG PLATED|HHBU2528-088S4P0|Kurt|美国 | 文定 |
 |刚下单|Blind Flange|5|90|-| FLANGE,UHV,SS,BLANK,FIXED, 1.33"OD|F0133X000N|Kurt|美国 | 文定 |
-
+|刚下单|zif socket not for vacuum|5|493.13||13*13 gold|169-PRS13001-12|digikey||何丽|
 
 -----------------
 
