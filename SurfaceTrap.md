@@ -3,9 +3,9 @@
 ## Setup
 * [Setup文献](http://aip.scitation.org/doi/pdf/10.1063/1.4879817)
 
-* [如何计算导视窗深度](https://github.com/iontrapnet/-/blob/master/ppt/Surface%20trap%20setup-viewport.pptx)
+* [如何计算导视窗深度](http://www.iontrap.net/-/ppt/Surface%20trap%20setup-viewport.pptx)
 
-* [腔体及内部所有零件](https://github.com/iontrapnet/-/blob/master/tmp/Surface%20Trap%20Setup.rar)
+* [腔体及内部所有零件](http://www.iontrap.net/-/tmp/Surface%20Trap%20Setup.rar)
 
-* [腔内pcb和CPGA](https://github.com/iontrapnet/-/commit/70e55246cadfb416e145ec2220d4e4061d93d672#diff-544fed4ad35faff8acba90f8c4d019c8)
+* [腔内pcb和CPGA](http://www.iontrap.net/-/pdf/vacuum_pcb_version1.pdf)
 
