@@ -6,4 +6,4 @@
 
 * [腔体及内部所有零件](https://github.com/iontrapnet/-/blob/master/tmp/Surface%20Trap%20Setup.rar)
 
-* [腔内pcb和CPGA](https://github.com/iontrapnet/-/commit/f15c6181f925a7b1f36af587ee842dffff00be69#diff-1ca7ae7c1cab351c39c642f88156362d)
+* [腔内pcb和CPGA](https://github.com/iontrapnet/-/commit/70e55246cadfb416e145ec2220d4e4061d93d672#diff-544fed4ad35faff8acba90f8c4d019c8)
