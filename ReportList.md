@@ -4,6 +4,8 @@
 
 [蔡明磊](https://github.com/iontrapnet/maverickcml/wiki/2018.1)
 
+[姜越](https://github.com/iontrapnet/Yue_J/wiki/Report-201801)
+
 [赵文定](https://github.com/iontrapnet/zhaowending/wiki/%E5%85%83%E6%97%A6%E5%90%8E%E8%BF%87%E5%B9%B4%E5%89%8D)
 
 [王玉](https://github.com/WYu-pkuphy/iontrapnet.github.io/wiki/WY%E2%80%98s--January--report@2018)
