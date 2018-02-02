@@ -8,6 +8,8 @@
 
 [王玉](https://github.com/WYu-pkuphy/iontrapnet.github.io/wiki/WY%E2%80%98s--January--report@2018)
 
+[梅全鑫](https://github.com/iontrapnet/Ricardo-May/wiki/ReportList-2018)
+
 # 2017年12月
 [蔡明磊](https://github.com/iontrapnet/maverickcml/wiki/2017.12)
 
