@@ -2,6 +2,7 @@
 # 2018年1月
 [王峻](http://www.iontrap.net/Jun_Wang/report/2018/01/31/RepJan18)
 
+[蔡明磊](https://github.com/iontrapnet/maverickcml/wiki/2018.1)
 
 [赵文定](https://github.com/iontrapnet/zhaowending/wiki/%E5%85%83%E6%97%A6%E5%90%8E%E8%BF%87%E5%B9%B4%E5%89%8D)
 
