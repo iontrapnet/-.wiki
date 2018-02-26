@@ -209,14 +209,14 @@ List for surface trap
 |到货|镊子|11|￥28.27|￥311|-|-|-|中国|姜越|
 |到货|样品盒|20+20+10|￥12.93|￥646.6|-|-|-|中国|姜越|
 |到货|焊锡|4|￥497.25|￥1989|0.8mm500g，0.5mm250g|-|kester|美国|姜越|
-|刚下单|feedthrough|4|1050|-| 2.75'' 4pin nickal 1kV 8A|EFT0141053|Kurt|美国 | 文定 |
-|刚下单|feedthrough|4|1020|-| 1.33'' 4pin nickal 1kV 8A|EFT0141052|Kurt|美国 | 文定 |
-|到货19个|Ag coated bolt|64|150|-| BOLT,HEX,SS,5/16-24 X 1-1/4", AG PLATED |XTEMP-HD HHBU3124-125S4P0|Kurt|美国 | 文定 |
-|到货，有红色螺丝|Ag coated bolt|64|200|-| BOLT,HEX,SS,5/16-24 X 2", AG PLATED|XTEMP-HD HHBU3124-200S4P0|Kurt|美国 | 文定 |
+|到货|feedthrough|4|1050|-| 2.75'' 4pin nickal 1kV 8A|EFT0141053|Kurt|美国 | 文定 |
+|到货|feedthrough|4|1020|-| 1.33'' 4pin nickal 1kV 8A|EFT0141052|Kurt|美国 | 文定 |
+|到货19个，又到货部分，应该齐全了|Ag coated bolt|64|150|-| BOLT,HEX,SS,5/16-24 X 1-1/4", AG PLATED |XTEMP-HD HHBU3124-125S4P0|Kurt|美国 | 文定 |
+|到货，有红色螺丝，到货14个完好的|Ag coated bolt|64|200|-| BOLT,HEX,SS,5/16-24 X 2", AG PLATED|XTEMP-HD HHBU3124-200S4P0|Kurt|美国 | 文定 |
 |到货|Ag coated bolt|25|20|-| SCREW,SOCKET HEAD CAP,SS, 8-32 X 1/2",AG PLATED|XTEMP-HD HHBU3124-200S4P0|Kurt|美国 | 文定 |
-|刚下单|Ag coated bolt|192|130|-| BOLT,HEX,SS,1/4-28 X 7/8", AG PLATED|HHBU2528-088S4P0|Kurt|美国 | 文定 |
+|到货|Ag coated bolt|192|130|-| BOLT,HEX,SS,1/4-28 X 7/8", AG PLATED|HHBU2528-088S4P0|Kurt|美国 | 文定 |
 |到货|Blind Flange|5|90|-| FLANGE,UHV,SS,BLANK,FIXED, 1.33"OD|F0133X000N|Kurt|美国 | 文定 |
-|刚下单|zif socket not for vacuum|5|493.13||13*13 gold|169-PRS13001-12|digikey||何丽|
+|到货|zif socket not for vacuum|5|493.13||13*13 gold|169-PRS13001-12|digikey||何丽|
 
 -----------------
 
